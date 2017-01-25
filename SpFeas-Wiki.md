@@ -6,8 +6,9 @@
   - ORB
     - Oriented FAST and Rotated BRIEF
     - Pyramid histograms of ORB key point features
-    - Rublee _et al._ (2011) ORB: an efficient alternative to SIFT or SURF.
     - Added to replace SURF, which was removed in OpenCV version 3.0.
+    - Reference
+      > Rublee _et al._ (2011) ORB: an efficient alternative to SIFT or SURF.
   - Saliency
     - Perazzi _et al._ (2012) Contrast Based Filtering for Salient Region Detection. 
 IEEE CVPR, Providence, Rhode Island, USA, June 16-21.
