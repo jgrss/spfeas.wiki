@@ -1,0 +1,21 @@
+# Updates
+
+## New in version 0.1.0
+
+- New features
+  - ORB
+    - Oriented FAST and Rotated BRIEF
+    - Pyramid histograms of ORB key point features
+    - Rublee ~et al.~ (2011) ORB: an efficient alternative to SIFT or SURF.
+    - Added to replace SURF, which was removed in OpenCV version 3.0.
+  - Saliency
+    - Perazzi ~et al.~ (2012) Contrast Based Filtering for Salient Region Detection. 
+IEEE CVPR, Providence, Rhode Island, USA, June 16-21.
+  - EVI2
+    - Modified (two-band) enhanced vegetation index
+
+- Modified features
+  - Mean
+    - Now computes mean and variance
+  - SFS
+    - Added pure C translations
