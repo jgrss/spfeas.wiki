@@ -16,9 +16,16 @@
 IEEE CVPR, Providence, Rhode Island, USA, June 16-21.
   - EVI2
     - Modified (two-band) enhanced vegetation index
+  - grad
+    - Gradient magnitude mean
 
-- Modified features
+- Modifications/bug fixes
+  - HoG
+    - Fixed issue with calculations on small scales sizes
+  - LSR
+    - Fixed issue with Fourier calculations on negative values
   - Mean
-    - Now computes mean and variance
+    - Now computes inverse distance weighted mean and variance
   - SFS
     - Added pure C translations
+    - Added an angle skip factor parameter
