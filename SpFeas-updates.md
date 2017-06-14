@@ -3,7 +3,7 @@
 ## New in version 0.2.0
 
 - Support
-  `SpFeas` 0.2.0 will support parallel tile reading _and_ writing.
+  - `SpFeas` 0.2.0 will support parallel tile reading _and_ writing.
 - Bug fixes
   - Added support to monitor corrupted input and output bands.
 
