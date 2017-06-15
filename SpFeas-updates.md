@@ -3,10 +3,16 @@
 ## New in version 0.2.0
 
 - New features
-  - `SpFeas` 0.2.0 will support parallel tile reading _and_ writing.
+  - `SpFeas 0.2.0` supports parallel tile reading _and_ writing.
   - Added `n-jobs-sections` and `n-jobs-chunks` parameters for dual parallelism.
 - Bug fixes
   - Added support to monitor corrupted input and output bands.
+- File storage
+  - Features are no longer stored as individual layers. 
+    - _All_ statistics are stored in one GeoTiff file.
+  - Feature are no longer stored as 1 image mosaic.
+    - Features are stored by tile.
+    - A VRT file still links to all tiles, which allows users to view a full mosaic.
 
 ## New in version 0.1.0
 
