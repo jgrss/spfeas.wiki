@@ -7,6 +7,8 @@
   - Added `n-jobs-sections` and `n-jobs-chunks` parameters for dual parallelism.
   - Added support to monitor corrupted input and output bands.
     - Status checking is performed with a master YAML file.
+- Bug fixes
+  - Fixed corrupted output blocks (chunks)
 - File storage
   - Features are no longer stored as individual layers. 
     - _All_ statistics are stored in one GeoTiff file.
