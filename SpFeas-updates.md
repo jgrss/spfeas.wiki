@@ -12,7 +12,7 @@
 - File storage
   - Features are no longer stored as individual layers. 
     - _All_ statistics are stored in one GeoTiff file.
-  - Feature are no longer stored as one image mosaic.
+  - Features are no longer stored as one image mosaic.
     - Features are stored by tile.
     - A VRT file still links to all tiles, which allows users to view a full mosaic.
 
