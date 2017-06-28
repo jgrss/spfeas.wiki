@@ -1,6 +1,6 @@
 # Updates
 
-## New in version 0.2.0
+## New in version 0.2.0b (0.2.0 coming)
 
 - New features
   - `SpFeas 0.2.0` supports parallel tile reading _and_ writing.
