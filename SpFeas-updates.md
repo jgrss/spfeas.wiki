@@ -1,6 +1,6 @@
 # Updates
 
-## New in version 0.2.1
+## New in version 0.2.2
 
 - Bug fixes
   - Changed YAML status writing from concurrent to single thread.
