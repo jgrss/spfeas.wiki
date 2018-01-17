@@ -1,5 +1,11 @@
 # Updates
 
+## New in version 0.2.1
+
+- Bug fixes
+  - Changed YAML status writing from concurrent to single thread.
+  - Fixed a bounds-checking error with the `mean` feature that occurred on occasion with odd section sizes.
+
 ## New in version 0.2.0
 
 - New features
