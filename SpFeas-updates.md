@@ -6,7 +6,7 @@
   - Changed YAML status writing from concurrent to single thread.
   - Fixed a bounds-checking error with the `mean` feature that occurred on occasion with odd section sizes.
   - Swapped `joblib` for `multiprocessing.Pool` to process sections in parallel.
-  - Removed multiple band functionality with `-bp`. This is hopefully a temporary fix, but the current architecture doesn't 
+  - Removed multiple band functionality with `-bp`. This is hopefully a temporary fix, but the current architecture doesn't support multiple bands.
 
 ## New in version 0.2.0
 
