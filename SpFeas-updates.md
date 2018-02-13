@@ -1,5 +1,14 @@
 # Updates
 
+## New in version 0.2.6
+
+- Bug fixes
+  - Now forcing GeoTiffs to BIGTIFF.
+  - Fixed satellite dictionary lookup error.
+- Removed `--format` command-line option
+- Added `--raster-options` command-line helper.
+- Added support for all spectral indices that are available in `MpGlue`.
+
 ## New in version 0.2.2
 
 - Bug fixes
