@@ -1,5 +1,11 @@
 # Updates
 
+## New in version 0.2.9
+
+- Bug fixes
+  - Fixed Python scalar issue with `LBP` calculations.
+  - However, the LBP outputs are still not correct.
+
 ## New in version 0.2.6
 
 - Bug fixes
