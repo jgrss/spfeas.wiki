@@ -1,5 +1,12 @@
 # Updates
 
+## New in version 0.3.0b
+
+- The goal of version `0.3.0` is to support SpFeas for Python `2.7`, `3.5`, and `3.6`.
+- Enhancements
+  - In progress:  updating syntax to support Python 2.x and 3.x versions.
+  - Added feature testing
+
 ## New in version 0.2.9
 
 - Bug fixes
