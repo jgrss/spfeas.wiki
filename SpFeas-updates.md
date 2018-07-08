@@ -6,6 +6,7 @@
 
 ## New in version 0.3.1
 
+- Reinstated parallel section processing
 - Fixed a bug with Gabor convolution scaling
 - Fixed a bug with Fourier window slicing
 
