@@ -1,6 +1,15 @@
 # Updates
 
-## New in version 0.3.0b
+## New in version 0.3.2
+
+- Fixed a bug with LBP moments
+
+## New in version 0.3.1
+
+- Fixed a bug with Gabor convolution scaling
+- Fixed a bug with Fourier window slicing
+
+## New in version 0.3.0
 
 - The goal of version `0.3.0` is to support SpFeas for Python `2.7`, `3.5`, and `3.6`.
 - Enhancements
