@@ -1,5 +1,9 @@
 # Updates
 
+## New in version 0.3.3
+
+- Upgraded SFS to allow for 1-pixel blocks
+
 ## New in version 0.3.2
 
 - Fixed a bug with LBP moments
