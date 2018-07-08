@@ -1,1 +1,1 @@
-Welcome to the spfeas wiki!
+Welcome to the `SpFeas` wiki! 
