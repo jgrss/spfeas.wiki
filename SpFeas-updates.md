@@ -1,5 +1,9 @@
 # Updates
 
+## New in version 0.3.4
+
+- Fixed bug that didn't allow processing of single-band imagery
+
 ## New in version 0.3.3
 
 - Upgraded SFS to allow for 1-pixel blocks
